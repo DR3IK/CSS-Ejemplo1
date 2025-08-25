@@ -1,0 +1,117 @@
+.Container {
+    /*Medida de Posicion*/
+    position: relative;
+    /*Ancho*/
+    width: 1000px;
+    /*Largo*/
+    height: 500px;
+    /*Bordes del Cuadro*/
+    border: 2px dashed black;
+}
+
+[class^="Box"] {
+    width: 200px;
+    height: 100px;
+    /*Estilo de Texto*/
+    font-weight: bold;
+    /*Espaciado de Texto*/
+    line-height: 1.5;
+    /*Alineacion del Texto*/
+    text-align: center;
+}
+
+.Box1 {
+    position: absolute;
+    background-color: #ffba08;
+}
+
+.Box2 {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    margin: auto;
+    background-color: #4a8fe7;
+}
+
+.Box3 {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #DF2935;
+}
+
+.Box4 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    top: 0;
+    margin: auto;
+    background-color: #A5A578;
+}
+
+.Box5 {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    top: 0;
+    margin: auto;
+    background-color: #9D8183;
+}
+
+.Box6 {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    top: 0;
+    margin: auto;
+    background-color: #955C8E;
+}
+
+.Box7 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+    background-color: gray;
+}
+
+.Box8 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    background-color: #D5573B;
+}
+
+.Box9 {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    margin: auto;
+    background-color: brown;
+}
+
+.Static {
+    position: static;
+    background-color: aquamarine;
+    padding: 10px;
+}
+
+.Absolute {
+    position: absolute;
+    bottom: 20px;
+    right: 50px;
+    background-color: greenyellow;
+    padding: 10px;
+}
+
+.Fixed {
+    position: fixed;
+    bottom: 20px;
+    left: 50px;
+    background-color: purple;
+    padding: 10px;
+}
